@@ -1,4 +1,9 @@
 # Bank Account GraphQL Service
+
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Spring Boot 3.4](https://img.shields.io/badge/Spring%20Boot%203.4-6DB33F?logo=springboot&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 A Spring Boot application that provides a GraphQL API for managing bank accounts.
 
 
@@ -101,3 +106,18 @@ mutation {
 mutation {
   supprimerCompte(id: "C001")
 }
+```
+
+## Related project
+
+The same service as a REST API: [bank-account-rest-service](https://github.com/aachraf94/bank-account-rest-service).
+
+## Tests
+
+```bash
+./mvnw test
+```
+
+## License
+
+[MIT](LICENSE) © [Achraf Abdelkebir](https://github.com/aachraf94)
